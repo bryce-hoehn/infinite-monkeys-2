@@ -10,4 +10,6 @@ such as backspacing instead of starting over, and limiting which keys the monkey
 
 Assignment for EMAT-60310 Creative Coding Fundamentals
 
+[Demo](https://bryce-hoehn.github.io/infinite-monkeys-2/)
+
 Typing sound effects from [khwez](https://freesound.org/people/khwez/) on [freesound.org](https://freesound.org)
